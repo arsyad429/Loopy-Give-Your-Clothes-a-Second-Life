@@ -1,6 +1,33 @@
 # Loopy — Give Your Clothes a Second Life ♻️
 
-Loopy membantu donatur memeriksa kondisi pakaian, mengajukan penjemputan, dan menukar poin. Aplikasi Android memakai Kotlin dan Jetpack Compose. Backend Go menyimpan data di PostgreSQL, mengirim OTP lewat SMTP, dan memakai Groq untuk pemeriksaan foto. [PRD v2.1](docs/reference/PRD-v2.1.md) · [Peta layar Figma](docs/screen-map.md)
+**Loopy** adalah aplikasi Android untuk mendonasikan pakaian bekas yang masih layak pakai. Pengguna dapat melakukan pemeriksaan awal kondisi pakaian melalui foto dengan bantuan AI, mengajukan penjemputan dari rumah, memantau status donasi, dan menukarkan poin dengan reward.
+
+Dengan semangat **“Give Your Clothes a Second Life”**, Loopy membantu pakaian yang sudah tidak digunakan agar dapat bermanfaat kembali dan mendukung pengurangan limbah tekstil. Aplikasi melayani dua peran: **donatur** yang mengajukan donasi dan **admin** yang meninjau pengajuan serta mengelola penjemputan.
+
+## Demo MVP
+
+Cuplikan berikut menampilkan bagian **Minimum Viable Product (MVP)** pada **01:33–01:56** dari rekaman demo Loopy (durasi 23 detik). Klik cuplikan untuk membuka video sumber di Google Drive.
+
+Demo memperlihatkan alur pemeriksaan pakaian: memilih jenis pakaian, mengambil foto, lalu melihat hasil pemeriksaan AI sebelum mengajukan penjemputan.
+
+[![Demo MVP Loopy — cuplikan video pada 01:33–01:56](docs/assets/loopy-mvp-demo.gif)](https://drive.google.com/file/d/1q8xsUInFQNVhIi9CUZnlSznk62bo3OQH/view?t=93)
+
+**[Tonton video demo Loopy](https://drive.google.com/file/d/1q8xsUInFQNVhIi9CUZnlSznk62bo3OQH/view?t=93)** · [Folder video demo](https://drive.google.com/drive/folders/1wsIqmdGBs2dpYljXjUjVf5QyDXjM06J8)
+
+Jika pemutar tidak langsung menuju bagian MVP, geser ke **01:33** dan tonton hingga **01:56**. Cuplikan GIF di atas diputar tanpa suara; video sumber tersedia melalui tautan.
+
+## Fitur utama
+
+| Fitur | Kegunaan |
+| --- | --- |
+| Akun dan verifikasi email | Donatur mendaftar, memverifikasi email dengan OTP, lalu masuk untuk mengelola donasi. |
+| Pemeriksaan pakaian dengan AI | Foto JPEG/PNG dan jenis pakaian digunakan untuk membantu pemeriksaan awal kelayakan donasi. |
+| Pengajuan penjemputan | Donatur mengisi alamat, kontak, jumlah pakaian, dan preferensi jadwal pickup. |
+| Pelacakan donasi | Halaman Donasiku menampilkan status pengajuan, jadwal final, dan riwayat donasi. |
+| Pengelolaan oleh admin | Admin meninjau pengajuan, menerima atau menolak dengan alasan, menetapkan jadwal, dan memperbarui status. |
+| Poin dan rewards | Donasi yang selesai memberi 10 poin per pengajuan; donatur dapat melihat saldo, katalog reward, dan riwayat penukaran. |
+
+Pemeriksaan AI merupakan penilaian awal. Admin tetap meninjau pengajuan sebelum proses penjemputan. Detail kebutuhan produk dan tampilan tersedia di [PRD v2.1](docs/reference/PRD-v2.1.md) dan [peta layar Figma](docs/screen-map.md).
 
 ## Alur aplikasi
 
@@ -8,6 +35,17 @@ Loopy membantu donatur memeriksa kondisi pakaian, mengajukan penjemputan, dan me
 2. Donatur memilih foto JPEG/PNG dan jenis pakaian. Hasil yang berpotensi layak membuka formulir pickup berisi alamat, kontak, jumlah, serta preferensi jadwal. [Pemeriksaan pakaian](android/app/src/main/java/id/ac/loopy/feature/clothingcheck/README.md) · [Form pickup](android/app/src/main/java/id/ac/loopy/feature/pickup/README.md)
 3. Admin meninjau pengajuan, menetapkan jadwal atau menolak dengan alasan, lalu menandai pengajuan dijemput dan selesai. Donatur melihat status, jadwal final, dan riwayat di Donasiku. [Alur admin](docs/donation-review-go.md)
 4. Penyelesaian memberi 10 poin sekali per pengajuan. Donatur melihat saldo, katalog, dan riwayat penukaran dari API. [Poin dan rewards](docs/completion-rewards.md)
+
+## Teknologi
+
+| Komponen | Teknologi |
+| --- | --- |
+| Aplikasi Android | Kotlin, Jetpack Compose, Retrofit, dan Room. |
+| Backend | Go untuk API, autentikasi, pengajuan donasi, dan transaksi poin. |
+| Database | PostgreSQL untuk akun, donasi, dan riwayat transaksi. |
+| Pemeriksaan foto | Groq untuk analisis kondisi pakaian melalui foto. |
+| Verifikasi email | SMTP untuk pengiriman OTP. |
+| Lingkungan pengembangan | Docker Compose untuk menjalankan backend dan database. |
 
 ## Menjalankan untuk pengembangan
 
