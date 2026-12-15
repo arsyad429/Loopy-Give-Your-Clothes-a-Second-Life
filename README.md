@@ -12,7 +12,7 @@ Demo memperlihatkan alur pemeriksaan pakaian: memilih jenis pakaian, mengambil f
 
 [![Demo MVP Loopy — cuplikan video pada 01:33–01:56](docs/assets/loopy-mvp-demo.gif)](https://drive.google.com/file/d/1q8xsUInFQNVhIi9CUZnlSznk62bo3OQH/view?t=93)
 
-**[Tonton video demo Loopy](https://drive.google.com/file/d/1q8xsUInFQNVhIi9CUZnlSznk62bo3OQH/view?t=93)** · [Folder video demo](https://drive.google.com/drive/folders/1wsIqmdGBs2dpYljXjUjVf5QyDXjM06J8)
+**[Tonton video demo Loopy](https://drive.google.com/file/d/1q8xsUInFQNVhIi9CUZnlSznk62bo3OQH/view?t=93)**
 
 Jika pemutar tidak langsung menuju bagian MVP, geser ke **01:33** dan tonton hingga **01:56**. Cuplikan GIF di atas diputar tanpa suara; video sumber tersedia melalui tautan.
 
