@@ -78,7 +78,7 @@ APK debug ada di `android/app/build/outputs/apk/debug/app-debug.apk`. Untuk VM, 
 | [Dokumentasi](docs/README.md) | Kontrak API, alur deploy, rujukan Figma, dan hasil verifikasi. |
 | [Skrip](scripts/README.md) | Build Android dalam container dan pemeriksaan struktur. |
 | [Desain](UI%20design/README.md) | Sumber desain Loopy. |
-| [GitHub](.github/README.md) | Workflow CI dan template kontribusi. |
+| [GitHub](.github/AUTOMATION.md) | Workflow CI dan template kontribusi. |
 
 [Compose development](compose.yaml) menjalankan API dan database serta profil opsional `tools`. [Compose LXC](compose.lxc.yaml) menjalankan backend dan database di VM. [Dockerfile Android](Dockerfile) membangun image untuk profil `tools`. Ikuti [panduan kontribusi](CONTRIBUTING.md) sebelum membuka PR.
 
